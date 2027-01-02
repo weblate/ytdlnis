@@ -144,7 +144,7 @@
     <string name="error_restarting_download">Terjadi kesalahan saat mencoba memulai ulang unduhan</string>
     <string name="create">Buat</string>
     <string name="update">Perbarui</string>
-    <string name="preferred_download_type">Jenis unduhan yang diutamakan</string>
+    <string name="preferred_download_type">Jenis unduhan pilihan utama</string>
     <string name="confirm_delete_logs_desc">Hapus seluruh daftar log, secara permanen.</string>
     <string name="select">Pilih</string>
     <string name="selected">Dipilih</string>
@@ -205,8 +205,8 @@
     <string name="format_id">Format ID</string>
     <string name="undo">Urungkan</string>
     <string name="format_filtering_hint">Semua butir harus berjenis yang sama untuk bisa menggunakan pilihan ini</string>
-    <string name="preferred_home_screen">Layar beranda yang diutamakan</string>
-    <string name="preferred_search_engine">Mesin telusur yang diutamakan</string>
+    <string name="preferred_home_screen">Layar beranda pilihan utama</string>
+    <string name="preferred_search_engine">Mesin telusur pilihan utama</string>
     <string name="preferred_search_engine_summary">Mesin telusur yang akan digunakan untuk penelusuran di dalam aplikasi</string>
     <string name="Theme">Tema</string>
     <string name="pure_theme_summary">Tema hitam legam/putih bersih</string>
@@ -229,12 +229,12 @@
     <string name="finished_download_notification_channel_description">Notifikasi unduhan yang selesai</string>
     <string name="quick_download">Unduhan cepat</string>
     <string name="download_already_exists">Unduhan sudah ada</string>
-    <string name="preferred_format_id">ID format yang diutamakan</string>
+    <string name="preferred_format_id">ID format pilihan utama</string>
     <string name="download_now">Unduh sekarang</string>
     <string name="remove_audio">Buang audio</string>
     <string name="pause">Jeda</string>
     <string name="updating_download_data">Memperbarui data butir unduhan</string>
-    <string name="preferred_locale">Wilayah yang diutamakan</string>
+    <string name="preferred_locale">Wilayah pilihan utama</string>
     <string name="resume">Lanjutkan</string>
     <string name="keep_cache">Simpan fragmen</string>
     <string name="incognito">Penyamaran</string>
@@ -297,7 +297,7 @@
     <string name="update_app_beta">Rilis versi beta</string>
     <string name="auto">Otomatis</string>
     <string name="export_file">Ekspor berkas</string>
-    <string name="preferred_audio_codec">Kodek audio yang diutamakan</string>
+    <string name="preferred_audio_codec">Kodek audio pilihan utama</string>
     <string name="schedule">Jadwal</string>
     <string name="user_agent_header">Header Agen Pengguna</string>
     <string name="search_command_hint">Telusuri dari perintah</string>
@@ -305,7 +305,7 @@
     <string name="errored_downloads">Unduhan yang galat</string>
     <string name="license">Lisensi</string>
     <string name="download_already_exists_summary">Apakah kamu tetap ingin mengunduh?</string>
-    <string name="preferred_video_codec">Kodek video yang diutamakan</string>
+    <string name="preferred_video_codec">Kodek video pilihan utama</string>
     <string name="sponsorblock_api_url">URL API SponsorBlock</string>
     <string name="modify_download_card">Modifikasi kartu unduhan</string>
     <string name="errored_download_notification_channel_description">Notifikasi unduhan yang cacat</string>
@@ -317,7 +317,7 @@
     <string name="length">Panjangnya</string>
     <string name="buffer_size_summary">Ukuran buffer unduhan, mis. 1024 atau 16K (1024 secara asali)</string>
     <string name="buffer_size">Ukuran buffer</string>
-    <string name="preferred_audio_language">Bahasa audio yang diutamakan</string>
+    <string name="preferred_audio_language">Bahasa audio pilihan utama</string>
     <string name="new_source">Sumber baru</string>
     <string name="delete_all_sources">Hapus semua sumber</string>
     <string name="force_ipv4_desc">Buat semua sambungan dengan IPv4</string>
@@ -417,7 +417,7 @@
     <string name="pause_all">Jeda semua</string>
     <string name="resume_all">Lanjutkan semua</string>
     <string name="package_name">Nama paket</string>
-    <string name="preferred_command_template">Templat perintah yang diutamakan</string>
+    <string name="preferred_command_template">Templat perintah pilihan utama</string>
     <string name="status">Status</string>
     <string name="deleted">Dihapus</string>
     <string name="websites">Situs web</string>
@@ -475,7 +475,7 @@
     <string name="video_compatible">Video kompatibel</string>
     <string name="video_compatible_summary">Mengodekan ulang video agar kompatibel dengan aplikasi lain</string>
     <string name="no_free_space_warning">Tidak ada ruang kosong bagi konfigurasi ini.</string>
-    <string name="preferred_format_size">Ukuran format yang diutamakan</string>
+    <string name="preferred_format_size">Ukuran format pilihan utama</string>
     <string name="smallest">Terkecil</string>
     <string name="largest">Terbesar</string>
     <string name="potoken_gvs">PO Token (GVS)</string>
@@ -592,7 +592,7 @@
     <string name="search_results">Hasil telusur</string>
     <string name="clear_info_json">Kosongkan infojson</string>
     <string name="internal_plugin_ffmpeg_preset">Prasetel FFmpeg untuk pengaya internal</string>
-    <string name="preferred_format_size_audio">Ukuran format audio yang diutamakan</string>
+    <string name="preferred_format_size_audio">Ukuran format audio pilihan utama</string>
     <string name="history_quick_action">Tombol tindakan segera</string>
     <string name="history_quick_action_summary">Tindakan yang akan dilakukan saat mengeklik tombol tindakan segera pada kartu riwayat</string>
     <string name="open_file">Buka berkas</string>
@@ -757,7 +757,7 @@
     <string name="use_downloaded_package">Gunakan versi yang diunduh</string>
     <string name="use_downloaded_package_summary">Secara asali, versi yang lebih baru antara versi yang dibundel dan yang diunduh akan digunakan</string>
     <string name="lyrics_from">Lirik dari %1$s</string>
-    <string name="lyrics_level">Tingkat lirik yang diutamakan</string>
+    <string name="lyrics_level">Tingkat lirik pilihan utama</string>
     <string name="lyrics_word_synced">Kata demi kata</string>
     <string name="lyrics_line_synced">Baris demi baris</string>
     <string name="lyrics_need_item_data">Perbarui data butir untuk menemukan lirik secara otomatis, atau cari liriknya</string>
@@ -805,4 +805,10 @@
     <string name="gallery_select_files">Pilih setidaknya satu berkas</string>
     <string name="select_files">Pilih berkas</string>
     <string name="gallery_selected_of">%1$d dari %2$s dipilih</string>
+    <string name="no_duplicates_found">Tidak ditemukan duplikat</string>
+    <plurals name="remove_duplicates_desc">
+        <item quantity="one">Remove %d duplicate item? One copy will be kept. Downloaded files will not be deleted.</item>
+        <item quantity="other">Buang %d duplikat? Satu salinan dari setiap butir akan disimpan. Berkas yang terunduh tidak akan dihapus</item>
+    </plurals>
+    <string name="cache_directory_not_writable">Direktori singgahan (cache) yang dipilih tidak bisa ditulis</string>
 </resources>
