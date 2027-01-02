@@ -816,4 +816,9 @@
     <string name="select_files">Faylları seçin</string>
     <string name="gallery_selected_of">%2$s fayldan %1$d-i seçildi</string>
     <string name="cache_directory_not_writable">Seçilmiş keş qovluğu yazıla bilən deyil</string>
+    <string name="no_duplicates_found">Dublikat tapılmadı</string>
+    <plurals name="remove_duplicates_desc">
+        <item quantity="one">%d dublikat element silinsin? Bir nüsxə saxlanılacaq. Yüklənmiş fayllar silinməyəcək.</item>
+        <item quantity="other">%d dublikat element silinsin? Bir nüsxə saxlanılacaq. Yüklənmiş fayllar silinməyəcək.</item>
+    </plurals>
 </resources>
