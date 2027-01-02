@@ -806,4 +806,9 @@
     <string name="gallery_selected_of">%1$d/%2$s 선택함</string>
     <string name="auto_update_gallerydl_summary">gallery-dl은 이미지 갤러리를 다운로드합니다. 사이트는 종종 바뀌므로 최신 상태를 유지하세요. 데이터는 PyPI에서 제공합니다.</string>
     <string name="cache_directory_not_writable">선택한 캐시 디렉터리에 쓸 수 없습니다</string>
+    <string name="no_duplicates_found">중복 없음</string>
+    <plurals name="remove_duplicates_desc">
+        <item quantity="one">%d dublikat element silinsin? Bir nüsxə saxlanılacaq. Yüklənmiş fayllar silinməyəcək.</item>
+        <item quantity="other">중복된 항목 %d개를 제거하시겠습니까? 사본 하나만 유지합니다. 다운로드한 파일은 삭제되지 않습니다.</item>
+    </plurals>
 </resources>
