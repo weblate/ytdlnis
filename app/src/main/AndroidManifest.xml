@@ -352,6 +352,11 @@
             android:configChanges="smallestScreenSize|layoutDirection|orientation|screenSize"
             android:exported="false" />
         <activity
+            android:name=".ui.downloads.VideoPlayerActivity"
+            android:configChanges="smallestScreenSize|screenLayout|orientation|screenSize"
+            android:exported="false"
+            android:taskAffinity="" />
+        <activity
             android:name=".ui.more.settings.SettingsActivity"
             android:configChanges="smallestScreenSize|layoutDirection|orientation|screenSize"
             android:exported="true"

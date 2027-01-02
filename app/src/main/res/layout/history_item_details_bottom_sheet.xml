@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout style="@style/Widget.Material3.BottomSheet"
+<androidx.core.widget.NestedScrollView style="@style/Widget.Material3.BottomSheet"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
@@ -10,6 +10,36 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical">
+
+        <FrameLayout
+            android:id="@+id/preview_frame"
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:alpha="0"
+            android:background="?attr/colorSurfaceContainerHighest"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/preview_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/exo_controls_fullscreen_enter_description"
+                android:visibility="gone" />
+
+            <androidx.media3.ui.PlayerView
+                android:id="@+id/preview_video"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone"
+                app:animation_enabled="false"
+                app:controller_layout_id="@layout/video_preview_controls"
+                app:pause_icon="@drawable/ic_lyrics_pause"
+                app:play_icon="@drawable/ic_lyrics_play"
+                app:show_timeout="3000"
+                app:shutter_background_color="@android:color/transparent"
+                app:surface_type="texture_view" />
+
+        </FrameLayout>
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
@@ -51,7 +81,8 @@
                 android:id="@+id/download_button_type"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="10dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="0dp"
                 android:clickable="false"
                 android:stateListAnimator="@null"
                 android:elevation="0dp"
@@ -62,7 +93,32 @@
                 app:layout_constraintTop_toTopOf="parent"
                 android:contentDescription="@string/share" />
 
+            <ImageView
+                android:id="@+id/share_badge"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/share_badge_background"
+                android:importantForAccessibility="no"
+                android:padding="2dp"
+                android:src="@drawable/baseline_share_24"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="@+id/download_button_type"
+                app:layout_constraintTop_toTopOf="@+id/download_button_type"
+                app:tint="?attr/colorOnPrimaryContainer" />
+
         </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.media3.ui.PlayerControlView
+            android:id="@+id/preview_audio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:visibility="gone"
+            app:controller_layout_id="@layout/audio_preview_controls"
+            app:pause_icon="@drawable/ic_lyrics_pause"
+            app:play_icon="@drawable/ic_lyrics_play"
+            app:show_timeout="0" />
 
         <HorizontalScrollView
             android:layout_width="wrap_content"
@@ -265,4 +321,4 @@
     </LinearLayout>
 
 
-</FrameLayout>
+</androidx.core.widget.NestedScrollView>

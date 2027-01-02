@@ -50,6 +50,7 @@ import androidx.core.view.children
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
 import androidx.core.widget.doOnTextChanged
+import androidx.fragment.app.FragmentActivity
 import androidx.fragment.app.FragmentManager
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
@@ -76,6 +77,7 @@ import com.deniscerri.ytdl.database.viewmodel.HistoryViewModel
 import com.deniscerri.ytdl.database.viewmodel.YTDLPViewModel
 import com.deniscerri.ytdl.ui.downloadcard.VideoCutListener
 import com.deniscerri.ytdl.ui.downloadcard.crop.VideoCropListener
+import com.deniscerri.ytdl.ui.downloads.HistoryPreview
 import com.deniscerri.ytdl.util.Extensions.calculateNextTimeForObserving
 import com.deniscerri.ytdl.util.Extensions.isYoutubeURL
 import com.deniscerri.ytdl.util.Extensions.createBadge
@@ -94,6 +96,7 @@ import com.google.android.material.button.MaterialButton
 import com.google.android.material.card.MaterialCardView
 import com.google.android.material.chip.Chip
 import com.google.android.material.chip.ChipGroup
+import com.google.android.material.color.MaterialColors
 import com.google.android.material.datepicker.CalendarConstraints
 import com.google.android.material.datepicker.DateValidatorPointForward
 import com.google.android.material.datepicker.MaterialDatePicker
@@ -806,7 +809,7 @@ object UiUtil {
 
     fun showHistoryItemDetailsCard(
         item: HistoryItem?,
-        context: Activity,
+        context: FragmentActivity,
         isPresent: Boolean,
         preferences: SharedPreferences,
         removeItem: (item:HistoryItem, removeFiles: Boolean) -> Unit,
@@ -838,6 +841,7 @@ object UiUtil {
         val typeImageResource = historyIcon(item!!.type, isPresent)
         btn?.setImageResource(typeImageResource)
 
+        bottomSheet.findViewById<View>(R.id.share_badge)?.isVisible = isPresent
         if (isPresent){
             btn?.apply {
                 if (item.downloadPath.size > 1){
@@ -846,6 +850,9 @@ object UiUtil {
                         @OptIn(ExperimentalBadgeUtils::class) override fun onGlobalLayout() {
                             val badgeDrawable = BadgeDrawable.create(context)
                             badgeDrawable.number = item.downloadPath.size
+                            badgeDrawable.badgeGravity = BadgeDrawable.BOTTOM_END
+                            badgeDrawable.backgroundColor = MaterialColors.getColor(btn, androidx.appcompat.R.attr.colorPrimary)
+                            badgeDrawable.badgeTextColor = MaterialColors.getColor(btn, com.google.android.material.R.attr.colorOnPrimary)
                             //Important to change the position of the Badge
                             badgeDrawable.horizontalOffset = 25
                             badgeDrawable.verticalOffset = 25
@@ -970,6 +977,7 @@ object UiUtil {
         if (!isPresent) openFile.visibility = View.GONE
         else redownload.visibility = View.GONE
 
+        HistoryPreview(context, bottomSheet).show(item)
         bottomSheet.show()
         val displayMetrics = DisplayMetrics()
         context.windowManager.defaultDisplay.getMetrics(displayMetrics)
