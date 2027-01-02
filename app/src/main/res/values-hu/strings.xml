@@ -72,7 +72,7 @@
     <string name="concurrent_downloads">Egyidejű letöltések</string>
     <string name="concurrent_fragments">Egyidejű töredékek</string>
     <string name="home">Kezdőlap</string>
-    <string name="cancel">Mégsem</string>
+    <string name="cancel">Mégse</string>
     <string name="download_notification_channel_name">Fájl letöltések</string>
     <string name="remove_results">Eredmények törlése</string>
     <string name="adjust_templates">Sablonok módosítása</string>
@@ -815,4 +815,10 @@
     <string name="gallery_select_files">Válasszon ki legalább egy fájlt</string>
     <string name="select_files">Fájlok kiválasztása</string>
     <string name="gallery_selected_of">%1$d kiválasztva a következőből: %2$s</string>
+    <string name="no_duplicates_found">Nem található ismétlődés</string>
+    <plurals name="remove_duplicates_desc">
+        <item quantity="one">Eltávolítja a(z) %d duplikált elemet? Egy példány megmarad. A letöltött fájlok nem törlődnek.</item>
+        <item quantity="other">Eltávolítja a(z) %d duplikált elemeket? Mindegyikből egy példány megmarad. A letöltött fájlok nem törlődnek.</item>
+    </plurals>
+    <string name="cache_directory_not_writable">A kiválasztott gyorsítótár-könyvtár nem írható</string>
 </resources>
